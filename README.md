@@ -5,11 +5,11 @@ A simple command-line password generator built with Python.
 ## Features
 
 - Generate random passwords
-- Customize password length
-- Include uppercase letters
-- Include lowercase letters
-- Include numbers
-- Include special characters
+- Set the password length from 1 to 10 characters
+- Use uppercase letters
+- Use lowercase letters
+- Use numbers
+- Use special characters
 - Handle invalid user input
 - Prevent invalid password lengths
 
@@ -26,15 +26,15 @@ python main.py
 ## Example
 
 ```text
-Enter the length of password: 12
-Generated password: aB7#kP2!xQ9@
+Enter the length of password(1-10): 8
+Generated password: aB7#kP2!
 ```
 
 ## Technologies Used
 
 - Python 3
-- random
-- string
+- random module
+- string module
 
 ## Project Purpose
 
@@ -44,6 +44,7 @@ This project was created to strengthen my understanding of Python fundamentals, 
 - Exception handling
 - Random data generation
 - String manipulation
+- User input validation
 
 ## Author
 
